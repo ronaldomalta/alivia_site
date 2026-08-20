@@ -1,0 +1,2189 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #faf9ff;
+    color: #222;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+header {
+    width: 100%;
+    height: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 8%;
+
+    background: white;
+
+    border-bottom: 1px solid #eee;
+
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #5525c9;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    color: #444;
+    font-size: 15px;
+    font-weight: 500;
+
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #5525c9;
+}
+
+.btn-header {
+    background: #5525c9;
+    color: white;
+
+    padding: 11px 24px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.btn-header:hover {
+    background: #421aa7;
+}
+
+
+/* =========================
+   HERO / PRIMEIRA PARTE
+========================= */
+
+.hero {
+    min-height: calc(100vh - 80px);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 80px;
+
+    padding: 80px 8%;
+
+    background:
+        radial-gradient(
+            circle at 85% 30%,
+            #eee8ff 0%,
+            transparent 35%
+        );
+}
+
+
+/* Texto da esquerda */
+
+.hero-texto {
+    max-width: 620px;
+}
+
+.tag {
+    display: inline-block;
+
+    background: #eee8ff;
+    color: #5525c9;
+
+    padding: 7px 15px;
+
+    border-radius: 30px;
+
+    font-size: 13px;
+    font-weight: bold;
+
+    margin-bottom: 25px;
+}
+
+.hero-texto h1 {
+    font-size: 58px;
+    line-height: 1.1;
+
+    color: #211d2d;
+
+    margin-bottom: 25px;
+}
+
+.hero-texto p {
+    max-width: 540px;
+
+    font-size: 18px;
+
+    color: #666;
+
+    margin-bottom: 35px;
+}
+
+
+/* Botões */
+
+.hero-botoes {
+    display: flex;
+    gap: 15px;
+}
+
+.btn-principal {
+    background: #5525c9;
+    color: white;
+
+    padding: 14px 28px;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.btn-principal:hover {
+    background: #421aa7;
+
+    transform: translateY(-2px);
+}
+
+.btn-secundario {
+    background: white;
+    color: #5525c9;
+
+    padding: 14px 28px;
+
+    border-radius: 8px;
+
+    border: 1px solid #d8cff5;
+
+    font-weight: bold;
+
+    transition: 0.2s;
+}
+
+.btn-secundario:hover {
+    background: #f3efff;
+}
+
+
+/* =========================
+   CARD DO ALIVIA
+========================= */
+
+.hero-card {
+    width: 380px;
+
+    background: white;
+
+    padding: 35px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 45px rgba(71, 40, 140, 0.12);
+}
+
+.icone {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #5525c9;
+
+    color: white;
+
+    font-size: 35px;
+
+    border-radius: 14px;
+
+    margin-bottom: 20px;
+}
+
+.hero-card h2 {
+    font-size: 24px;
+
+    margin-bottom: 10px;
+
+    color: #292334;
+}
+
+.hero-card > p {
+    color: #777;
+
+    font-size: 14px;
+
+    margin-bottom: 25px;
+}
+
+.mini-card {
+    background: #f7f5fc;
+
+    padding: 13px 15px;
+
+    margin-bottom: 10px;
+
+    border-radius: 8px;
+
+    color: #4c4261;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+.mini-card:hover {
+    background: #eee8ff;
+
+    transform: translateX(4px);
+}
+
+
+/* =========================
+   COMO FUNCIONA
+========================= */
+
+.como-funciona {
+    padding: 100px 8%;
+
+    text-align: center;
+
+    background: white;
+}
+
+.subtitulo {
+    color: #5525c9;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+.como-funciona h2 {
+    font-size: 38px;
+
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    color: #292334;
+}
+
+.descricao {
+    color: #777;
+
+    margin-bottom: 60px;
+}
+
+
+/* Cards dos passos */
+
+.passos {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+    max-width: 1100px;
+
+    margin: auto;
+}
+
+.passo {
+    padding: 35px;
+
+    background: #faf9ff;
+
+    border: 1px solid #eee9fa;
+
+    border-radius: 15px;
+
+    text-align: left;
+
+    transition: 0.25s;
+}
+
+.passo:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 10px 30px rgba(71, 40, 140, 0.08);
+}
+
+.numero {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #5525c9;
+
+    color: white;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+.passo h3 {
+    color: #292334;
+
+    margin-bottom: 10px;
+}
+
+.passo p {
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   AVISO
+========================= */
+
+.aviso {
+    max-width: 1000px;
+
+    margin: 80px auto;
+
+    padding: 35px;
+
+    background: #f1edff;
+
+    border-left: 5px solid #5525c9;
+
+    border-radius: 10px;
+}
+
+.aviso h2 {
+    color: #392474;
+
+    margin-bottom: 8px;
+
+    font-size: 20px;
+}
+
+.aviso p {
+    color: #665c7a;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   RODAPÉ
+========================= */
+
+footer {
+    padding: 40px 8%;
+
+    text-align: center;
+
+    background: #211d2d;
+
+    color: white;
+}
+
+footer strong {
+    display: block;
+
+    color: white;
+
+    font-size: 24px;
+
+    margin-bottom: 5px;
+}
+
+footer p {
+    color: #aaa4b7;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 900px) {
+
+    nav {
+        display: none;
+    }
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding-top: 60px;
+    }
+
+    .hero-texto h1 {
+        font-size: 42px;
+    }
+
+    .hero-texto p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-botoes {
+        justify-content: center;
+    }
+
+    .hero-card {
+        width: 100%;
+
+        max-width: 420px;
+
+        text-align: left;
+    }
+
+    .passos {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Celulares menores */
+
+@media (max-width: 500px) {
+
+    header {
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 26px;
+    }
+
+    .btn-header {
+        padding: 9px 16px;
+    }
+
+    .hero {
+        padding: 50px 5%;
+    }
+
+    .hero-texto h1 {
+        font-size: 36px;
+    }
+
+    .hero-texto p {
+        font-size: 16px;
+    }
+
+    .hero-botoes {
+        flex-direction: column;
+    }
+
+    .btn-principal,
+    .btn-secundario {
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .hero-card {
+        padding: 25px;
+    }
+
+    .como-funciona {
+        padding: 70px 5%;
+    }
+
+    .como-funciona h2 {
+        font-size: 30px;
+    }
+
+    .aviso {
+        margin: 50px 5%;
+    }
+}
+/* =========================
+   PÁGINA DE CADASTRO
+========================= */
+
+.logo {
+    text-decoration: none;
+}
+
+.btn-voltar {
+    color: #5525c9;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.pagina-cadastro {
+    min-height: calc(100vh - 80px);
+    padding: 60px 20px 100px;
+    background: #faf9ff;
+}
+
+.cadastro-container {
+    max-width: 850px;
+    margin: auto;
+}
+
+
+/* =========================
+   ETAPAS
+========================= */
+
+.etapas {
+    max-width: 420px;
+    margin: 0 auto 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.etapa {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    color: #aaa;
+}
+
+.etapa span {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e7e4ec;
+
+    font-weight: bold;
+}
+
+.etapa p {
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.etapa.ativa {
+    color: #5525c9;
+}
+
+.etapa.ativa span {
+    background: #5525c9;
+    color: white;
+}
+
+.linha-etapa {
+    width: 140px;
+    height: 2px;
+
+    background: #ddd8e8;
+
+    margin: 0 15px 20px;
+}
+
+
+/* =========================
+   TÍTULO
+========================= */
+
+.cadastro-titulo {
+    text-align: center;
+
+    margin-bottom: 40px;
+}
+
+.cadastro-titulo h1 {
+    font-size: 36px;
+
+    color: #292334;
+
+    margin: 8px 0;
+}
+
+.cadastro-titulo p {
+    color: #777;
+}
+
+
+/* =========================
+   FORMULÁRIO
+========================= */
+
+#formCadastro {
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 18px;
+
+    border: 1px solid #eee9f7;
+
+    box-shadow: 0 10px 35px rgba(70, 45, 120, 0.06);
+}
+
+.form-secao {
+    padding-bottom: 35px;
+    margin-bottom: 35px;
+
+    border-bottom: 1px solid #eee;
+}
+
+.form-secao h2 {
+    font-size: 20px;
+
+    color: #302943;
+
+    margin-bottom: 3px;
+}
+
+.form-descricao {
+    color: #888;
+
+    font-size: 14px;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   CAMPOS
+========================= */
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 20px;
+}
+
+.campo-grande {
+    grid-column: 1 / -1;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+}
+
+.campo label {
+    font-size: 14px;
+
+    font-weight: bold;
+
+    color: #494157;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    border: 1px solid #ddd8e6;
+
+    border-radius: 8px;
+
+    background: white;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 14px;
+
+    color: #333;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    border-color: #5525c9;
+
+    box-shadow: 0 0 0 3px rgba(85, 37, 201, 0.08);
+}
+
+.campo small {
+    color: #999;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   MEDICAMENTOS
+========================= */
+
+.adicionar-medicamento {
+    display: flex;
+
+    gap: 10px;
+}
+
+.btn-adicionar {
+    border: none;
+
+    background: #eee8ff;
+
+    color: #5525c9;
+
+    padding: 0 20px;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.btn-adicionar:hover {
+    background: #ddd2ff;
+}
+
+.lista-medicamentos {
+    margin-top: 18px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.medicamento-item {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 15px;
+
+    background: #f7f5fc;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+.medicamento-item button {
+    border: none;
+
+    background: transparent;
+
+    color: #d24c4c;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+
+/* =========================
+   PRIVACIDADE
+========================= */
+
+.privacidade-box {
+    display: flex;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    margin-bottom: 25px;
+
+    background: #f2eeff;
+
+    border-radius: 10px;
+}
+
+.privacidade-icone {
+    font-size: 22px;
+}
+
+.privacidade-box strong {
+    color: #44336f;
+
+    font-size: 14px;
+}
+
+.privacidade-box p {
+    color: #766b8d;
+
+    font-size: 12px;
+
+    margin-top: 3px;
+}
+
+
+/* =========================
+   BOTÃO CONTINUAR
+========================= */
+
+.btn-continuar {
+    width: 100%;
+
+    border: none;
+
+    background: #5525c9;
+
+    color: white;
+
+    padding: 15px;
+
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.btn-continuar:hover {
+    background: #421aa7;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================
+   CADASTRO RESPONSIVO
+========================= */
+
+@media (max-width: 650px) {
+
+    .pagina-cadastro {
+        padding: 40px 15px 70px;
+    }
+
+    #formCadastro {
+        padding: 25px 20px;
+    }
+
+    .cadastro-titulo h1 {
+        font-size: 29px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-grande {
+        grid-column: auto;
+    }
+
+    .adicionar-medicamento {
+        flex-direction: column;
+    }
+
+    .btn-adicionar {
+        padding: 12px;
+    }
+
+    .linha-etapa {
+        width: 80px;
+    }
+}
+
+/* =========================
+   PÁGINA DO CHAT
+========================= */
+
+.chat-page {
+    background: #f7f5fc;
+}
+
+.pagina-chat {
+    min-height: calc(100vh - 80px);
+
+    padding: 50px 20px 80px;
+}
+
+.chat-container {
+    width: 100%;
+    max-width: 900px;
+
+    margin: auto;
+}
+
+
+/* =========================
+   CABEÇALHO DO CHAT
+========================= */
+
+.chat-cabecalho {
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    background: white;
+
+    padding: 22px 25px;
+
+    border-radius: 18px 18px 0 0;
+
+    border: 1px solid #ebe7f2;
+
+    border-bottom: none;
+}
+
+.avatar-alivia {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    background: #5525c9;
+
+    color: white;
+
+    border-radius: 14px;
+
+    font-size: 30px;
+    font-weight: 300;
+}
+
+.chat-cabecalho h1 {
+    color: #302943;
+
+    font-size: 20px;
+
+    margin-bottom: 3px;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+
+    gap: 6px;
+
+    color: #777;
+
+    font-size: 12px;
+}
+
+.status span {
+    width: 8px;
+    height: 8px;
+
+    background: #4caf50;
+
+    border-radius: 50%;
+}
+
+
+/* =========================
+   MENSAGENS
+========================= */
+
+.mensagens {
+    height: 430px;
+
+    overflow-y: auto;
+
+    padding: 30px;
+
+    background: white;
+
+    border-left: 1px solid #ebe7f2;
+    border-right: 1px solid #ebe7f2;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+.mensagem {
+    display: flex;
+
+    max-width: 75%;
+}
+
+.mensagem-alivia {
+    align-self: flex-start;
+}
+
+.mensagem-usuario {
+    align-self: flex-end;
+}
+
+.balao {
+    padding: 13px 17px;
+
+    border-radius: 15px;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+.mensagem-alivia .balao {
+    background: #f1edff;
+
+    color: #4a3a6c;
+
+    border-bottom-left-radius: 4px;
+}
+
+.mensagem-usuario .balao {
+    background: #5525c9;
+
+    color: white;
+
+    border-bottom-right-radius: 4px;
+}
+
+
+/* =========================
+   INDICADOR DIGITANDO
+========================= */
+
+.digitando {
+    display: flex;
+
+    gap: 4px;
+
+    padding: 13px 17px;
+
+    background: #f1edff;
+
+    border-radius: 15px;
+
+    width: fit-content;
+}
+
+.digitando span {
+    width: 6px;
+    height: 6px;
+
+    background: #8069b5;
+
+    border-radius: 50%;
+
+    animation: digitandoAnimacao 1s infinite;
+}
+
+.digitando span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.digitando span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes digitandoAnimacao {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-4px);
+    }
+}
+
+
+/* =========================
+   SUGESTÕES
+========================= */
+
+.sugestoes {
+    padding: 18px 25px;
+
+    background: #fbfaff;
+
+    border-left: 1px solid #ebe7f2;
+    border-right: 1px solid #ebe7f2;
+    border-top: 1px solid #f0edf5;
+}
+
+.sugestoes p {
+    color: #888;
+
+    font-size: 12px;
+
+    margin-bottom: 10px;
+}
+
+.sugestoes-botoes {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+}
+
+.sugestoes button {
+    border: 1px solid #dcd4f3;
+
+    background: white;
+
+    color: #5525c9;
+
+    padding: 8px 14px;
+
+    border-radius: 20px;
+
+    cursor: pointer;
+
+    font-size: 12px;
+
+    transition: 0.2s;
+}
+
+.sugestoes button:hover {
+    background: #eee8ff;
+
+    border-color: #c9bbef;
+}
+
+
+/* =========================
+   ENVIO
+========================= */
+
+.chat-envio {
+    display: flex;
+
+    gap: 10px;
+
+    padding: 20px 25px;
+
+    background: white;
+
+    border: 1px solid #ebe7f2;
+
+    border-radius: 0 0 18px 18px;
+}
+
+.chat-envio input {
+    flex: 1;
+
+    padding: 13px 16px;
+
+    border: 1px solid #ddd8e6;
+
+    border-radius: 9px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    transition: 0.2s;
+}
+
+.chat-envio input:focus {
+    border-color: #5525c9;
+
+    box-shadow: 0 0 0 3px rgba(85, 37, 201, 0.07);
+}
+
+.chat-envio button {
+    border: none;
+
+    background: #5525c9;
+
+    color: white;
+
+    padding: 0 25px;
+
+    border-radius: 9px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.chat-envio button:hover {
+    background: #421aa7;
+}
+
+.chat-aviso {
+    text-align: center;
+
+    color: #999;
+
+    font-size: 11px;
+
+    margin-top: 15px;
+}
+
+
+/* =========================
+   ETAPA CONCLUÍDA
+========================= */
+
+.etapa.concluida {
+    color: #5525c9;
+}
+
+.etapa.concluida span {
+    background: #e9e2ff;
+
+    color: #5525c9;
+}
+
+.linha-concluida {
+    background: #a995df;
+}
+
+
+/* =========================
+   CHAT RESPONSIVO
+========================= */
+
+@media (max-width: 650px) {
+
+    .pagina-chat {
+        padding: 30px 10px 60px;
+    }
+
+    .mensagens {
+        height: 400px;
+
+        padding: 20px 15px;
+    }
+
+    .mensagem {
+        max-width: 88%;
+    }
+
+    .sugestoes {
+        padding: 15px;
+    }
+
+    .chat-envio {
+        padding: 15px;
+    }
+
+    .chat-envio button {
+        padding: 0 16px;
+    }
+}
+
+/* =========================
+   PÁGINA SOBRE
+========================= */
+
+.nav-ativo {
+    color: #5525c9;
+    font-weight: bold;
+}
+
+
+/* =========================
+   HERO SOBRE
+========================= */
+
+.sobre-hero {
+    min-height: 430px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 80px 8%;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at 50% 20%,
+            #e9e2ff 0%,
+            #faf9ff 55%
+        );
+}
+
+.sobre-hero-conteudo {
+    max-width: 800px;
+}
+
+.sobre-hero h1 {
+    font-size: 48px;
+
+    line-height: 1.15;
+
+    color: #292334;
+
+    margin-bottom: 20px;
+}
+
+.sobre-hero p {
+    max-width: 700px;
+
+    margin: auto;
+
+    color: #716a7d;
+
+    font-size: 17px;
+}
+
+
+/* =========================
+   CONTEÚDO SOBRE
+========================= */
+
+.sobre-conteudo {
+    max-width: 1100px;
+
+    margin: auto;
+
+    padding: 100px 30px;
+
+    display: grid;
+
+    grid-template-columns: 1.5fr 1fr;
+
+    gap: 80px;
+
+    align-items: center;
+}
+
+.sobre-texto h2 {
+    font-size: 34px;
+
+    line-height: 1.2;
+
+    color: #292334;
+
+    margin: 10px 0 25px;
+}
+
+.sobre-texto p {
+    color: #706a79;
+
+    font-size: 15px;
+
+    margin-bottom: 16px;
+}
+
+
+/* CARD DE DESTAQUE */
+
+.sobre-destaque {
+    padding: 45px 35px;
+
+    background: #5525c9;
+
+    color: white;
+
+    border-radius: 20px;
+
+    box-shadow: 0 15px 40px rgba(85, 37, 201, 0.18);
+}
+
+.sobre-destaque-icone {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 25px;
+
+    background: white;
+
+    color: #5525c9;
+
+    border-radius: 14px;
+
+    font-size: 34px;
+}
+
+.sobre-destaque h3 {
+    font-size: 28px;
+
+    margin-bottom: 10px;
+}
+
+.sobre-destaque p {
+    color: #e2daf8;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   ÁREAS
+========================= */
+
+.areas-alivia {
+    padding: 90px 8%;
+
+    background: #f8f6fd;
+}
+
+.areas-titulo {
+    text-align: center;
+
+    margin-bottom: 50px;
+}
+
+.areas-titulo h2 {
+    color: #292334;
+
+    font-size: 36px;
+
+    margin-top: 8px;
+}
+
+.areas-grid {
+    max-width: 1100px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.area-card {
+    padding: 35px;
+
+    background: white;
+
+    border: 1px solid #ebe6f5;
+
+    border-radius: 16px;
+
+    transition: 0.25s;
+}
+
+.area-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 12px 30px rgba(70, 40, 130, 0.08);
+}
+
+.area-icone {
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 20px;
+
+    background: #eee8ff;
+
+    border-radius: 13px;
+
+    font-size: 24px;
+}
+
+.area-card h3 {
+    color: #332c40;
+
+    font-size: 18px;
+
+    margin-bottom: 10px;
+}
+
+.area-card p {
+    color: #777;
+
+    font-size: 14px;
+}
+
+
+/* =========================
+   AVISO SOBRE
+========================= */
+
+.sobre-aviso {
+    max-width: 1000px;
+
+    margin: 80px auto;
+
+    padding: 30px;
+
+    display: flex;
+
+    gap: 20px;
+
+    background: #fff8e8;
+
+    border: 1px solid #f1dfb4;
+
+    border-radius: 15px;
+}
+
+.sobre-aviso-icone {
+    width: 45px;
+    height: 45px;
+
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f0c767;
+
+    color: #4e3a0d;
+
+    border-radius: 50%;
+
+    font-weight: bold;
+
+    font-size: 20px;
+}
+
+.sobre-aviso h2 {
+    color: #4c3d1e;
+
+    font-size: 19px;
+
+    margin-bottom: 8px;
+}
+
+.sobre-aviso p {
+    color: #776b51;
+
+    font-size: 13px;
+
+    margin-bottom: 5px;
+}
+
+
+/* =========================
+   CHAMADA FINAL
+========================= */
+
+.sobre-cta {
+    padding: 80px 20px;
+
+    text-align: center;
+
+    background: white;
+}
+
+.sobre-cta h2 {
+    color: #292334;
+
+    font-size: 32px;
+
+    margin-bottom: 5px;
+}
+
+.sobre-cta p {
+    color: #777;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   SOBRE RESPONSIVO
+========================= */
+
+@media (max-width: 800px) {
+
+    .sobre-hero h1 {
+        font-size: 37px;
+    }
+
+    .sobre-conteudo {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+
+        padding: 70px 25px;
+    }
+
+    .areas-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-aviso {
+        margin: 50px 20px;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    .sobre-hero {
+        min-height: 380px;
+
+        padding: 60px 20px;
+    }
+
+    .sobre-hero h1 {
+        font-size: 32px;
+    }
+
+    .sobre-hero p {
+        font-size: 15px;
+    }
+
+    .sobre-texto h2 {
+        font-size: 28px;
+    }
+
+    .areas-titulo h2 {
+        font-size: 29px;
+    }
+
+    .sobre-aviso {
+        flex-direction: column;
+    }
+
+}
+
+/* =========================
+   BOTÃO DARK MODE
+========================= */
+
+.header-acoes {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-tema {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #ddd8e6;
+
+    border-radius: 10px;
+
+    background: #f7f5fc;
+
+    cursor: pointer;
+
+    font-size: 18px;
+
+    transition: 0.25s;
+}
+
+.btn-tema:hover {
+    background: #eee8ff;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   TRANSIÇÃO DE TEMA
+========================= */
+
+body,
+header,
+.hero,
+.hero-card,
+.como-funciona,
+.passo,
+.aviso,
+footer,
+#formCadastro,
+.chat-cabecalho,
+.mensagens,
+.sugestoes,
+.chat-envio,
+.area-card,
+.sobre-cta,
+.sobre-hero,
+.areas-alivia {
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-mode {
+    background: #111018;
+    color: #f3f0f8;
+}
+
+
+/* HEADER */
+
+body.dark-mode header {
+    background: #181620;
+
+    border-bottom-color: #292632;
+}
+
+body.dark-mode nav a {
+    color: #c7c2d1;
+}
+
+body.dark-mode nav a:hover,
+body.dark-mode .nav-ativo {
+    color: #a98cff;
+}
+
+body.dark-mode .logo {
+    color: #a98cff;
+}
+
+body.dark-mode .btn-voltar {
+    color: #b69cff;
+}
+
+body.dark-mode .btn-tema {
+    background: #25222e;
+
+    border-color: #373241;
+
+    color: white;
+}
+
+body.dark-mode .btn-tema:hover {
+    background: #302b3c;
+}
+
+
+/* =========================
+   HOME
+========================= */
+
+body.dark-mode .hero {
+    background:
+        radial-gradient(
+            circle at 85% 30%,
+            #271d42 0%,
+            #111018 40%
+        );
+}
+
+body.dark-mode .hero-texto h1 {
+    color: #f5f2fa;
+}
+
+body.dark-mode .hero-texto p {
+    color: #aaa4b4;
+}
+
+body.dark-mode .tag {
+    background: #29203d;
+
+    color: #b69cff;
+}
+
+body.dark-mode .hero-card {
+    background: #1b1922;
+
+    box-shadow: 0 15px 45px rgba(0, 0, 0, 0.25);
+}
+
+body.dark-mode .hero-card h2 {
+    color: #f2eef8;
+}
+
+body.dark-mode .hero-card > p {
+    color: #aaa4b4;
+}
+
+body.dark-mode .mini-card {
+    background: #25222e;
+
+    color: #cbc5d5;
+}
+
+body.dark-mode .mini-card:hover {
+    background: #302a40;
+}
+
+body.dark-mode .btn-secundario {
+    background: #1c1924;
+
+    color: #b69cff;
+
+    border-color: #3b3155;
+}
+
+body.dark-mode .btn-secundario:hover {
+    background: #282234;
+}
+
+
+/* COMO FUNCIONA */
+
+body.dark-mode .como-funciona {
+    background: #15131b;
+}
+
+body.dark-mode .como-funciona h2 {
+    color: #f3f0f8;
+}
+
+body.dark-mode .descricao {
+    color: #9d97a8;
+}
+
+body.dark-mode .passo {
+    background: #1c1924;
+
+    border-color: #2b2734;
+}
+
+body.dark-mode .passo h3 {
+    color: #eeeaf5;
+}
+
+body.dark-mode .passo p {
+    color: #9f99aa;
+}
+
+
+/* AVISO */
+
+body.dark-mode .aviso {
+    background: #251e36;
+
+    border-left-color: #8b65ef;
+}
+
+body.dark-mode .aviso h2 {
+    color: #c8b5ff;
+}
+
+body.dark-mode .aviso p {
+    color: #aca4ba;
+}
+
+
+/* =========================
+   CADASTRO
+========================= */
+
+body.dark-mode .pagina-cadastro {
+    background: #111018;
+}
+
+body.dark-mode .cadastro-titulo h1 {
+    color: #f3f0f8;
+}
+
+body.dark-mode .cadastro-titulo p {
+    color: #a49eae;
+}
+
+body.dark-mode #formCadastro {
+    background: #1a1820;
+
+    border-color: #292631;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+body.dark-mode .form-secao {
+    border-bottom-color: #302c38;
+}
+
+body.dark-mode .form-secao h2 {
+    color: #f0ecf5;
+}
+
+body.dark-mode .form-descricao {
+    color: #9993a3;
+}
+
+body.dark-mode .campo label {
+    color: #cbc5d4;
+}
+
+body.dark-mode .campo input,
+body.dark-mode .campo textarea {
+    background: #22202a;
+
+    border-color: #383441;
+
+    color: #f1edf5;
+}
+
+body.dark-mode .campo input::placeholder,
+body.dark-mode .campo textarea::placeholder {
+    color: #716b7b;
+}
+
+body.dark-mode .campo input:focus,
+body.dark-mode .campo textarea:focus {
+    border-color: #8c69e8;
+
+    box-shadow: 0 0 0 3px rgba(140, 105, 232, 0.12);
+}
+
+body.dark-mode .campo small {
+    color: #85808e;
+}
+
+body.dark-mode .btn-adicionar {
+    background: #302644;
+
+    color: #bea6ff;
+}
+
+body.dark-mode .btn-adicionar:hover {
+    background: #3b2e54;
+}
+
+body.dark-mode .medicamento-item {
+    background: #25222e;
+
+    color: #d2ccd9;
+}
+
+body.dark-mode .privacidade-box {
+    background: #272035;
+}
+
+body.dark-mode .privacidade-box strong {
+    color: #d3c4ff;
+}
+
+body.dark-mode .privacidade-box p {
+    color: #a49bad;
+}
+
+
+/* =========================
+   CHATBOT
+========================= */
+
+body.dark-mode.chat-page {
+    background: #111018;
+}
+
+body.dark-mode .chat-cabecalho {
+    background: #1a1820;
+
+    border-color: #2c2834;
+}
+
+body.dark-mode .chat-cabecalho h1 {
+    color: #f1edf6;
+}
+
+body.dark-mode .status {
+    color: #9993a3;
+}
+
+body.dark-mode .mensagens {
+    background: #16141c;
+
+    border-color: #2c2834;
+}
+
+body.dark-mode .mensagem-alivia .balao {
+    background: #292239;
+
+    color: #ded6ef;
+}
+
+body.dark-mode .sugestoes {
+    background: #1a1820;
+
+    border-color: #2c2834;
+}
+
+body.dark-mode .sugestoes p {
+    color: #928c9c;
+}
+
+body.dark-mode .sugestoes button {
+    background: #23202b;
+
+    color: #bda6ff;
+
+    border-color: #3c3450;
+}
+
+body.dark-mode .sugestoes button:hover {
+    background: #302841;
+}
+
+body.dark-mode .chat-envio {
+    background: #1a1820;
+
+    border-color: #2c2834;
+}
+
+body.dark-mode .chat-envio input {
+    background: #24212b;
+
+    border-color: #3a3543;
+
+    color: #f1edf5;
+}
+
+body.dark-mode .chat-envio input::placeholder {
+    color: #77717f;
+}
+
+body.dark-mode .chat-aviso {
+    color: #77717f;
+}
+
+
+/* =========================
+   SOBRE
+========================= */
+
+body.dark-mode .sobre-hero {
+    background:
+        radial-gradient(
+            circle at 50% 20%,
+            #2b2144 0%,
+            #111018 60%
+        );
+}
+
+body.dark-mode .sobre-hero h1 {
+    color: #f4f0f9;
+}
+
+body.dark-mode .sobre-hero p {
+    color: #aaa4b4;
+}
+
+body.dark-mode .sobre-texto h2 {
+    color: #f1edf6;
+}
+
+body.dark-mode .sobre-texto p {
+    color: #a19ba9;
+}
+
+body.dark-mode .areas-alivia {
+    background: #15131b;
+}
+
+body.dark-mode .areas-titulo h2 {
+    color: #f1edf6;
+}
+
+body.dark-mode .area-card {
+    background: #1d1a24;
+
+    border-color: #2d2935;
+}
+
+body.dark-mode .area-card h3 {
+    color: #eeeaf4;
+}
+
+body.dark-mode .area-card p {
+    color: #9e98a8;
+}
+
+body.dark-mode .area-icone {
+    background: #302644;
+}
+
+body.dark-mode .sobre-aviso {
+    background: #292518;
+
+    border-color: #494127;
+}
+
+body.dark-mode .sobre-aviso h2 {
+    color: #e4d49c;
+}
+
+body.dark-mode .sobre-aviso p {
+    color: #b6ad91;
+}
+
+body.dark-mode .sobre-cta {
+    background: #111018;
+}
+
+body.dark-mode .sobre-cta h2 {
+    color: #f1edf6;
+}
+
+body.dark-mode .sobre-cta p {
+    color: #9f99a8;
+}
+
+
+/* =========================
+   FOOTER DARK
+========================= */
+
+body.dark-mode footer {
+    background: #0c0b10;
+}

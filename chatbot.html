@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assistente | Alivia</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="chat-page">
+
+    <!-- CABEÇALHO -->
+    <header>
+
+        <a href="index.html" class="logo">
+            Alivia
+        </a>
+
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="cadastro.html">Cadastro</a>
+            <a href="sobre.html">Sobre</a>
+        </nav>
+
+        <div class="header-acoes">
+
+    <button id="btnTema" class="btn-tema" type="button">
+        🌙
+    </button>
+
+    <a href="cadastro.html" class="btn-voltar">
+        ← Cadastro
+    </a>
+
+</div>
+
+    </header>
+
+
+    <main class="pagina-chat">
+
+        <div class="chat-container">
+
+            <!-- ETAPAS -->
+            <div class="etapas">
+
+                <div class="etapa concluida">
+                    <span>✓</span>
+                    <p>Cadastro</p>
+                </div>
+
+                <div class="linha-etapa linha-concluida"></div>
+
+                <div class="etapa ativa">
+                    <span>2</span>
+                    <p>Assistente</p>
+                </div>
+
+            </div>
+
+
+            <!-- CABEÇALHO DO CHAT -->
+            <div class="chat-cabecalho">
+
+                <div class="avatar-alivia">
+                    +
+                </div>
+
+                <div>
+                    <h1>Assistente Alivia</h1>
+
+                    <div class="status">
+                        <span></span>
+                        Disponível
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- ÁREA DAS MENSAGENS -->
+            <div
+                id="mensagens"
+                class="mensagens"
+            ></div>
+
+
+            <!-- SUGESTÕES -->
+            <div class="sugestoes">
+
+                <p>Você pode falar sobre:</p>
+
+                <div class="sugestoes-botoes">
+
+                    <button onclick="usarSugestao('Estou com dor')">
+                        Dor
+                    </button>
+
+                    <button onclick="usarSugestao('Quero falar sobre meus medicamentos')">
+                        Medicamentos
+                    </button>
+
+                    <button onclick="usarSugestao('Estou sentindo alguns sintomas')">
+                        Sintomas
+                    </button>
+
+                    <button onclick="usarSugestao('Tenho uma dúvida odontológica')">
+                        Odontologia
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- CAMPO DE ENVIO -->
+            <div class="chat-envio">
+
+                <input
+                    type="text"
+                    id="mensagemInput"
+                    placeholder="Digite sua mensagem..."
+                    autocomplete="off"
+                >
+
+                <button
+                    id="btnEnviar"
+                    type="button"
+                >
+                    Enviar
+                </button>
+
+            </div>
+
+
+            <p class="chat-aviso">
+                O Alivia é uma ferramenta de apoio e não substitui
+                a avaliação de um profissional de saúde.
+            </p>
+
+        </div>
+
+    </main>
+
+    <script src="js/tema.js"></script>
+    <script src="js/chatbot.js"></script>
+
+</body>
+</html>
